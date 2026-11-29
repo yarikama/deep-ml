@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:43:05.221Z",
+  "generated_at": "2026-11-29T05:54:47.715Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -662,6 +662,19 @@
       "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
       "first_solved_at": "2026-11-29T05:43:04.623Z",
       "last_pushed_at": "2026-11-29T05:43:04.623Z"
+    },
+    "problem:1072": {
+      "kind": "problem",
+      "id": "1072",
+      "title": "Pairwise Cosine Similarity Matrix",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1072",
+      "path": "problems/1072-pairwise-cosine-similarity-matrix",
+      "first_solved_at": "2026-11-29T05:54:47.161Z",
+      "last_pushed_at": "2026-11-29T05:54:47.161Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
