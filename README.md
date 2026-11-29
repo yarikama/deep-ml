@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**51** solved · 34 problems · 0 labs · 17 math
+**52** solved · 34 problems · 0 labs · 18 math
 
 ![Coverage](./coverage.svg)
 
@@ -59,6 +59,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-11-22 | [solution](math/0030-ml-workflow-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-11-22 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-11-22 | [solution](math/0007-vector-operations) |
+| [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-11-29 | [solution](math/0020-bayes-theorem) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-11-22 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-11-22 | [solution](math/0011-determinants-and-trace) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-11-22 | [solution](math/0012-inverse-and-rank) |
