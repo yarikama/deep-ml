@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:34:21.221Z",
+  "generated_at": "2026-11-30T23:45:09.772Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -747,6 +747,19 @@
       "last_pushed_at": "2026-11-30T23:34:20.156Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:336": {
+      "kind": "problem",
+      "id": "336",
+      "title": "Compute Posterior Probability using Bayes' Theorem",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/336",
+      "path": "problems/0336-compute-posterior-probability-using-bayes-theorem",
+      "first_solved_at": "2026-11-30T23:45:09.018Z",
+      "last_pushed_at": "2026-11-30T23:45:09.018Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
