@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:42:06.931Z",
+  "generated_at": "2026-12-02T08:46:01.630Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -864,6 +864,19 @@
       "last_pushed_at": "2026-12-02T08:42:06.188Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:1271": {
+      "kind": "problem",
+      "id": "1271",
+      "title": "Tensor Puzzle: Extract the Diagonal",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1271",
+      "path": "problems/1271-tensor-puzzle-extract-the-diagonal",
+      "first_solved_at": "2026-12-02T08:46:00.895Z",
+      "last_pushed_at": "2026-12-02T08:46:00.895Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
