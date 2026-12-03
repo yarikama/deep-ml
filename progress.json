@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:26:45.528Z",
+  "generated_at": "2026-12-03T20:26:24.786Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1215,6 +1215,19 @@
       "last_pushed_at": "2026-12-03T05:26:44.786Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:2517": {
+      "kind": "problem",
+      "id": "2517",
+      "title": "Average Hidden States into Word Vectors, and Place a Word the Network Never Saw",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/2517",
+      "path": "problems/2517-average-hidden-states-into-word-vectors-and-place-a-word-the-network-never-saw",
+      "first_solved_at": "2026-12-03T20:26:23.940Z",
+      "last_pushed_at": "2026-12-03T20:26:23.940Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
