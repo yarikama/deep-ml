@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:04:05.007Z",
+  "generated_at": "2026-12-03T05:14:48.376Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1176,6 +1176,19 @@
       "last_pushed_at": "2026-12-03T05:04:04.147Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:898": {
+      "kind": "problem",
+      "id": "898",
+      "title": "Backprop a Linear Layer by Hand",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/898",
+      "path": "problems/0898-backprop-a-linear-layer-by-hand",
+      "first_solved_at": "2026-12-03T05:14:46.389Z",
+      "last_pushed_at": "2026-12-03T05:14:46.389Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
