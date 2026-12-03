@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:32:44.104Z",
+  "generated_at": "2026-12-03T04:36:24.499Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1020,6 +1020,19 @@
       "last_pushed_at": "2026-12-03T04:32:43.225Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:1276": {
+      "kind": "problem",
+      "id": "1276",
+      "title": "Tensor Puzzle: Stack Two Vectors as Rows",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1276",
+      "path": "problems/1276-tensor-puzzle-stack-two-vectors-as-rows",
+      "first_solved_at": "2026-12-03T04:36:22.968Z",
+      "last_pushed_at": "2026-12-03T04:36:22.968Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
