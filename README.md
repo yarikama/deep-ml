@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**102** solved · 71 problems · 0 labs · 23 math · 8 intuition
+**103** solved · 71 problems · 0 labs · 23 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -120,6 +120,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-11-30 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-02 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
+| [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-03 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-02 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-02 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-02 | [solution](intuition/line-of-best-fit-through-the-cloud) |
