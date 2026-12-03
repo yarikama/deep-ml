@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:26:24.786Z",
+  "generated_at": "2026-12-03T20:39:53.800Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1228,6 +1228,19 @@
       "last_pushed_at": "2026-12-03T20:26:23.940Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:2440": {
+      "kind": "problem",
+      "id": "2440",
+      "title": "RNNsearch's Deep Output: A Maxout Layer Before the Softmax",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/2440",
+      "path": "problems/2440-rnnsearch-s-deep-output-a-maxout-layer-before-the-softmax",
+      "first_solved_at": "2026-12-03T20:39:52.988Z",
+      "last_pushed_at": "2026-12-03T20:39:52.988Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
