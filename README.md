@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**123** solved · 90 problems · 1 labs · 23 math · 9 intuition
+**124** solved · 90 problems · 2 labs · 23 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -108,6 +108,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [MNIST: Pytorch DataLoader](https://www.deep-ml.com/labs/1) | medium | 2026-12-06 | [solution](labs/0001-mnist-pytorch-dataloader) |
+| [PyTorch: Implement Your Own Gradient Descent Training Step](https://www.deep-ml.com/labs/12) | medium | 2026-12-06 | [solution](labs/0012-pytorch-implement-your-own-gradient-descent-training-step) |
 
 ## Math
 
