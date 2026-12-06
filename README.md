@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**122** solved · 90 problems · 0 labs · 23 math · 9 intuition
+**123** solved · 90 problems · 1 labs · 23 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -102,6 +102,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Sequence Mask by Lengths](https://www.deep-ml.com/problems/1281) | medium | 2026-12-03 | [solution](problems/1281-tensor-puzzle-sequence-mask-by-lengths) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-12-04 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Tensor Puzzle: Bucketize Values into Bins](https://www.deep-ml.com/problems/1288) | hard | 2026-12-06 | [solution](problems/1288-tensor-puzzle-bucketize-values-into-bins) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [MNIST: Pytorch DataLoader](https://www.deep-ml.com/labs/1) | medium | 2026-12-06 | [solution](labs/0001-mnist-pytorch-dataloader) |
 
 ## Math
 

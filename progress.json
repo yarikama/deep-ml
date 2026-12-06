@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:40:21.868Z",
+  "generated_at": "2026-12-06T22:02:24.295Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1540,6 +1540,19 @@
       "last_pushed_at": "2026-12-06T21:40:21.149Z",
       "language": "python",
       "lines": 20
+    },
+    "lab:1": {
+      "kind": "lab",
+      "id": "1",
+      "title": "MNIST: Pytorch DataLoader",
+      "difficulty": "medium",
+      "category": "Data Pipelines",
+      "url": "https://www.deep-ml.com/labs/1",
+      "path": "labs/0001-mnist-pytorch-dataloader",
+      "first_solved_at": "2026-12-06T22:02:23.544Z",
+      "last_pushed_at": "2026-12-06T22:02:23.544Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
