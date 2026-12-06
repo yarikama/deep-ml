@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:20:16.289Z",
+  "generated_at": "2026-12-06T08:26:17.688Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1460,6 +1460,19 @@
       "path": "problems/1287-tensor-puzzle-repeat-a-vector-as-rows",
       "first_solved_at": "2026-12-06T08:20:15.781Z",
       "last_pushed_at": "2026-12-06T08:20:15.781Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:1288": {
+      "kind": "problem",
+      "id": "1288",
+      "title": "Tensor Puzzle: Bucketize Values into Bins",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1288",
+      "path": "problems/1288-tensor-puzzle-bucketize-values-into-bins",
+      "first_solved_at": "2026-12-06T08:26:17.147Z",
+      "last_pushed_at": "2026-12-06T08:26:17.147Z",
       "language": "python",
       "lines": 7
     }
