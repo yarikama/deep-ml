@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:35:50.175Z",
+  "generated_at": "2026-12-06T21:40:21.868Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1527,6 +1527,19 @@
       "last_pushed_at": "2026-12-06T21:35:49.218Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:1399": {
+      "kind": "problem",
+      "id": "1399",
+      "title": "Custom Autograd Function: Swish Forward and Backward",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1399",
+      "path": "problems/1399-custom-autograd-function-swish-forward-and-backward",
+      "first_solved_at": "2026-12-06T21:40:21.149Z",
+      "last_pushed_at": "2026-12-06T21:40:21.149Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
