@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:11:21.465Z",
+  "generated_at": "2026-12-06T08:16:05.984Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1421,6 +1421,19 @@
       "path": "problems/1284-tensor-puzzle-flatten-a-matrix-by-indexing",
       "first_solved_at": "2026-12-06T08:11:20.605Z",
       "last_pushed_at": "2026-12-06T08:11:20.605Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:1285": {
+      "kind": "problem",
+      "id": "1285",
+      "title": "Tensor Puzzle: Linspace from Endpoints",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1285",
+      "path": "problems/1285-tensor-puzzle-linspace-from-endpoints",
+      "first_solved_at": "2026-12-06T08:16:05.401Z",
+      "last_pushed_at": "2026-12-06T08:16:05.401Z",
       "language": "python",
       "lines": 15
     }
