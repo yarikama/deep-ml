@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:29:54.365Z",
+  "generated_at": "2026-12-06T22:52:43.997Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1577,6 +1577,19 @@
       "path": "math/0454-bayesian-linear-regression-posterior-and-posterior-predictive",
       "first_solved_at": "2026-12-06T22:29:53.652Z",
       "last_pushed_at": "2026-12-06T22:29:53.652Z"
+    },
+    "problem:1817": {
+      "kind": "problem",
+      "id": "1817",
+      "title": "Bayesian Linear Regression: Sequential Posterior and Predictive Bands",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1817",
+      "path": "problems/1817-bayesian-linear-regression-sequential-posterior-and-predictive-bands",
+      "first_solved_at": "2026-12-06T22:52:43.275Z",
+      "last_pushed_at": "2026-12-06T22:52:43.275Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
