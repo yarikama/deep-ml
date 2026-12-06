@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:37:59.118Z",
+  "generated_at": "2026-12-06T08:56:16.934Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1488,6 +1488,19 @@
       "last_pushed_at": "2026-12-06T08:37:58.194Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:888": {
+      "kind": "problem",
+      "id": "888",
+      "title": "Save and Load Model Weights with state_dict",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/888",
+      "path": "problems/0888-save-and-load-model-weights-with-state-dict",
+      "first_solved_at": "2026-12-06T08:56:16.280Z",
+      "last_pushed_at": "2026-12-06T08:56:16.280Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }

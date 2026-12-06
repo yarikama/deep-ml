@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**118** solved · 86 problems · 0 labs · 23 math · 9 intuition
+**119** solved · 87 problems · 0 labs · 23 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -50,6 +50,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/881) | easy | 2026-12-03 | [solution](problems/0881-reshape-and-transpose-a-tensor) |
 | [RNNsearch's Deep Output: A Maxout Layer Before the Softmax](https://www.deep-ml.com/problems/2440) | easy | 2026-12-03 | [solution](problems/2440-rnnsearch-s-deep-output-a-maxout-layer-before-the-softmax) |
 | [Run One Training Step: Forward, Loss, Backward, Optimizer](https://www.deep-ml.com/problems/886) | easy | 2026-12-04 | [solution](problems/0886-run-one-training-step-forward-loss-backward-optimizer) |
+| [Save and Load Model Weights with state_dict](https://www.deep-ml.com/problems/888) | easy | 2026-12-06 | [solution](problems/0888-save-and-load-model-weights-with-state-dict) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-11-22 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-12-03 | [solution](problems/1224-single-linear-neuron-forward) |
 | [Tensor Puzzle: Circular Roll by One](https://www.deep-ml.com/problems/1277) | easy | 2026-12-03 | [solution](problems/1277-tensor-puzzle-circular-roll-by-one) |
