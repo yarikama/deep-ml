@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:41:01.906Z",
+  "generated_at": "2026-12-08T07:45:18.024Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1603,6 +1603,19 @@
       "last_pushed_at": "2026-12-07T01:41:00.195Z",
       "language": "python",
       "lines": 105
+    },
+    "lab:18": {
+      "kind": "lab",
+      "id": "18",
+      "title": "Train a Linear Regression Model",
+      "difficulty": "easy",
+      "category": "Regression",
+      "url": "https://www.deep-ml.com/labs/18",
+      "path": "labs/0018-train-a-linear-regression-model",
+      "first_solved_at": "2026-12-08T07:45:17.207Z",
+      "last_pushed_at": "2026-12-08T07:45:17.207Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
