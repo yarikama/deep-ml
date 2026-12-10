@@ -53,4 +53,6 @@ def multi_head_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor, n_he
     V = V.reshape(seq_len, n_heads, d_k).transpose(0, 1)
 
     out = self_attention(Q, K, V)
+
+    # (n_heads, seq_len, d_k) -> (seq_len, n_heads, d_k) -> (seq_len, d_model)
     return out.transpose(0, 1).reshape(seq_len, d_model)
