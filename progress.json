@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:45:40.865Z",
+  "generated_at": "2026-12-10T04:53:51.301Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1668,6 +1668,19 @@
       "last_pushed_at": "2026-12-10T04:45:40.014Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:115": {
+      "kind": "problem",
+      "id": "115",
+      "title": "Implement Batch Normalization for BCHW Input",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/115",
+      "path": "problems/0115-implement-batch-normalization-for-bchw-input",
+      "first_solved_at": "2026-12-10T04:53:50.578Z",
+      "last_pushed_at": "2026-12-10T04:53:50.578Z",
+      "language": "python",
+      "lines": 59
     }
   }
 }
