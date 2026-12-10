@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:05:40.770Z",
+  "generated_at": "2026-12-10T05:14:21.335Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1707,6 +1707,19 @@
       "last_pushed_at": "2026-12-10T05:05:39.497Z",
       "language": "python",
       "lines": 15
+    },
+    "intuition:listen-and-collect": {
+      "kind": "intuition",
+      "id": "listen-and-collect",
+      "title": "Listen and collect",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/listen-and-collect",
+      "path": "intuition/listen-and-collect-listen-and-collect",
+      "first_solved_at": "2026-12-10T05:14:20.575Z",
+      "last_pushed_at": "2026-12-10T05:14:20.575Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
