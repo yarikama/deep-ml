@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**145** solved · 97 problems · 6 labs · 27 math · 15 intuition
+**146** solved · 97 problems · 6 labs · 27 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -172,6 +172,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-10 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-10 | [solution](intuition/whos-to-blame-who-s-to-blame) |
+| [Word order matters](https://www.deep-ml.com/intuition/word-order-matters) | easy | 2026-12-10 | [solution](intuition/word-order-matters-word-order-matters) |
 
 ---
 
