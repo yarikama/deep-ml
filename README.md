@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**139** solved · 93 problems · 5 labs · 27 math · 14 intuition
+**140** solved · 93 problems · 5 labs · 27 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -153,6 +153,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Don’t depend on the neighbours](https://www.deep-ml.com/intuition/dont-depend-on-neighbours) | easy | 2026-12-10 | [solution](intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours) |
+| [Don’t peek](https://www.deep-ml.com/intuition/dont-peek) | easy | 2026-12-10 | [solution](intuition/dont-peek-don-t-peek) |
 | [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-10 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-02 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-02 | [solution](intuition/grade-calculator-grade-calculator) |
