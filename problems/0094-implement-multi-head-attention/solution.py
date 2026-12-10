@@ -28,7 +28,7 @@ def self_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor) -> torch.T
         Attention output of shape (seq_len, d_k)
     """
     d_k = K.shape[-1]
-    scores = (Q @ K.T) / (d_k ** 0.5)
+    scores = (Q @ K.transpose(-2, -1)) / (d_k ** 0.5)
     W = torch.softmax(scores, dim=-1)
     return W @ V
 
@@ -43,13 +43,14 @@ def multi_head_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor, n_he
     Returns:
         Attention output of shape (seq_len, d_model)
     """
-    q_heads = torch.chunk(Q, n_heads, dim=-1)
-    k_heads = torch.chunk(K, n_heads, dim=-1)
-    v_heads = torch.chunk(V, n_heads, dim=-1)
+    seq_len, d_model = Q.shape
+    d_k = d_model // n_heads
 
-    outputs = [
-        self_attention(q, k, v) for q, k, v in zip(
-            q_heads, k_heads, v_heads
-        )
-    ]
-    return torch.cat(outputs, dim=-1)
+    # (seq_len, d_model) -> (seq_len, n_heads, d_k) -> (n_heads, seq_len, d_k) 
+
+    Q = Q.reshape(seq_len, n_heads, d_k).transpose(0, 1)
+    K = K.reshape(seq_len, n_heads, d_k).transpose(0, 1)
+    V = V.reshape(seq_len, n_heads, d_k).transpose(0, 1)
+
+    out = self_attention(Q, K, V)
+    return out.transpose(0, 1).reshape(seq_len, d_model)
