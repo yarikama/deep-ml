@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:53:16.721Z",
+  "generated_at": "2026-12-12T11:09:29.840Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1883,6 +1883,19 @@
       "last_pushed_at": "2026-12-12T10:53:15.790Z",
       "language": "python",
       "lines": 69
+    },
+    "problem:1056": {
+      "kind": "problem",
+      "id": "1056",
+      "title": "Pre-Norm GPT Transformer Block Forward Pass",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1056",
+      "path": "problems/1056-pre-norm-gpt-transformer-block-forward-pass",
+      "first_solved_at": "2026-12-12T11:09:28.980Z",
+      "last_pushed_at": "2026-12-12T11:09:28.980Z",
+      "language": "python",
+      "lines": 60
     }
   }
 }
