@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:09:29.840Z",
+  "generated_at": "2026-12-20T22:06:00.975Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1896,6 +1896,19 @@
       "last_pushed_at": "2026-12-12T11:09:28.980Z",
       "language": "python",
       "lines": 60
+    },
+    "intuition:learn-from-the-teachers-doubts": {
+      "kind": "intuition",
+      "id": "learn-from-the-teachers-doubts",
+      "title": "Learn from the teacher’s doubts",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/learn-from-the-teachers-doubts",
+      "path": "intuition/learn-from-the-teachers-doubts-learn-from-the-teacher-s-doubts",
+      "first_solved_at": "2026-12-20T22:05:59.853Z",
+      "last_pushed_at": "2026-12-20T22:05:59.853Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }

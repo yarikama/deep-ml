@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**150** solved · 100 problems · 6 labs · 27 math · 17 intuition
+**151** solved · 100 problems · 6 labs · 27 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -168,6 +168,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-11-30 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-02 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Keep the original](https://www.deep-ml.com/intuition/keep-the-original) | easy | 2026-12-10 | [solution](intuition/keep-the-original-keep-the-original) |
+| [Learn from the teacher’s doubts](https://www.deep-ml.com/intuition/learn-from-the-teachers-doubts) | easy | 2026-12-20 | [solution](intuition/learn-from-the-teachers-doubts-learn-from-the-teacher-s-doubts) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-10 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-03 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-02 | [solution](intuition/the-billionaire-the-billionaire) |
