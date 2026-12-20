@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**151** solved · 100 problems · 6 labs · 27 math · 18 intuition
+**152** solved · 101 problems · 6 labs · 27 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -93,6 +93,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-10 | [solution](problems/0107-implement-masked-self-attention) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-10 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Jacobian Matrix Calculation](https://www.deep-ml.com/problems/202) | medium | 2026-11-25 | [solution](problems/0202-jacobian-matrix-calculation) |
+| [Knowledge Distillation Loss](https://www.deep-ml.com/problems/227) | medium | 2026-12-20 | [solution](problems/0227-knowledge-distillation-loss) |
 | [Matrix Rank](https://www.deep-ml.com/problems/329) | medium | 2026-11-22 | [solution](problems/0329-matrix-rank) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-11-22 | [solution](problems/0009-matrix-times-matrix) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-11-30 | [solution](problems/0080-normal-distribution-pdf-calculator) |

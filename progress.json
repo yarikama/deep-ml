@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:06:00.975Z",
+  "generated_at": "2026-12-20T22:10:49.350Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1909,6 +1909,19 @@
       "last_pushed_at": "2026-12-20T22:05:59.853Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:227": {
+      "kind": "problem",
+      "id": "227",
+      "title": "Knowledge Distillation Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/227",
+      "path": "problems/0227-knowledge-distillation-loss",
+      "first_solved_at": "2026-12-20T22:10:48.107Z",
+      "last_pushed_at": "2026-12-20T22:10:48.107Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
